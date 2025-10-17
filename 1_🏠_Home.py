@@ -9,7 +9,7 @@ st.title("Disaster Monitoring System")
 st.write(f'<hr style="background-color: #E84545; margin-top: 0;'
         'margin-bottom: 0; height: 3px; border: none; border-radius: 3px;">',
         unsafe_allow_html=True,)
-st.caption("By: M. Alfian Prasetyo")
+st.caption("By: Siddhartha & Roshini")
 
 # konten
 st.write("")
